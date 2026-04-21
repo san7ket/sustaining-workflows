@@ -1,0 +1,11 @@
+# Local workflow state (per-user, never committed)
+**/data/state.yaml
+
+# Artifacts generated at runtime
+artifacts/
+
+# Local-only working files
+.local/
+
+# OS files
+.DS_Store
